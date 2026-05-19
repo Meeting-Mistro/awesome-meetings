@@ -63,6 +63,7 @@ Tools ideal for remote teams, async work, or distributed cultures (many free or 
 | [QuickRetro](https://quickretro.app/)                       | 🆓             | Open-source & self-hosted retrospectives with modern UI         |
 | [Parabol](https://www.parabol.co)                           | 💰 / Free Plan | Powerful retrospective + sprint-planning tool with integrations |
 | [EasyRetro](https://easyretro.io)                           | 💰 / Free Tier | Board + voting + export for remote retrospectives               |
+| [TimezonePair](https://www.timezonepair.com)                | 🆓             | Live clocks and business-hours overlap for any two cities. One-click .ics invite, DST-aware, no sign-up. |
 
 > 📝 Icons: 🆓 = free / open-source / free tier; 💰 = paid plan (some offer limited free access)
 
