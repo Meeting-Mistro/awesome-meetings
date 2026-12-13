@@ -63,6 +63,7 @@ Tools ideal for remote teams, async work, or distributed cultures (many free or 
 | [QuickRetro](https://quickretro.app/)                       | 🆓             | Open-source & self-hosted retrospectives with modern UI         |
 | [Parabol](https://www.parabol.co)                           | 💰 / Free Plan | Powerful retrospective + sprint-planning tool with integrations |
 | [EasyRetro](https://easyretro.io)                           | 💰 / Free Tier | Board + voting + export for remote retrospectives               |
+| [Standup Tools](https://standup.tools/)                     | 💰 / Free Plan | Collaborative retrospectives with voting and follow-up actions  |
 
 > 📝 Icons: 🆓 = free / open-source / free tier; 💰 = paid plan (some offer limited free access)
 
