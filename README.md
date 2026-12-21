@@ -46,6 +46,7 @@ Ideas to make retrospectives, sprint reviews, and team check-ins more engaging, 
 * [Lego Retrospective (Guest Post)](https://www.growingagile.co.za/2017/03/guest-post-lego-retrospective/) — Use LEGO to facilitate open communication and creativity.
 * [Squad Health Check (Spotify model)](https://engineering.atspotify.com/2014/09/16/squad-health-check-model/) — Visual tool for team wellbeing & process diagnostics.
 * [Kudo Cards](https://management30.com/practice/kudo-box/) — An easy way to boost morale, recognize wins, and build team culture.
+* [KitFlow Free Host & Printable Tools](https://kitflowstudio.com/free-resources/) — Free, no-login meeting icebreaker generator, party game picker, copier print calculator, and printable cipher wheel maker for facilitators and workshops.
 
 ---
 
